@@ -292,6 +292,30 @@ Then implement. If you get stuck, reopen this note, not `SortColors.java`.
 
 If that comes out cleanly, the pattern is yours.
 
+### Keep the streak
+
+A streak dies when a day has zero contact with the pattern. It does not die because the solution was imperfect. Use the smallest version that still counts, then stop.
+
+| Rule | What counts as the day | What breaks the streak |
+| --- | --- | --- |
+| Touch it once | Ten minutes: draw the four zones and say what `low`, `mid`, and `high` own | Closing the laptop with no trace of the problem |
+| Same slot | One fixed time. Morning, before other work, is enough | Waiting for a free evening that never arrives |
+| Blank-file days stay blank | Day 1 and Day 7: write from memory. If you stall, open this note, not `SortColors.java` | Reading the solution and calling it practice |
+| One line in a log | Date, what you did, and the one mistake you almost made | A perfect session you cannot remember tomorrow |
+| Missed day | Next morning, only the four zones. Then the normal task | "I already broke it" and skipping the rest of the week |
+| Chain forward | The day you can teach section 16 out loud, start Move Zeroes or Sort Array By Parity the same day | Parking the pattern because this one problem feels finished |
+| Stop while it is clear | End on a successful dry run of `[2, 0, 2, 1, 1, 0]` | Grinding extra problems until the invariant is fuzzy again |
+
+The daily minimum, if the full plan is too much:
+
+```text
+1. Draw: 0-zone | 1-zone | unknown | 2-zone
+2. Say: 0 moves both, 1 moves mid, 2 moves only high
+3. Write one line in the log
+```
+
+That is a kept day.
+
 ## 17. Active recall
 
 | Question | Answer you should be able to give |
