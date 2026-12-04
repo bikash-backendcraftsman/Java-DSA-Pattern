@@ -34,49 +34,7 @@ The class was refined one step at a time:
 
 The array length is fixed by the constructor. A push on a full stack does not grow the array. It rejects the value.
 
-## Reference code
-
-```java
-package com.technostack.easy;
-
-public class Stack_Using_Array {
-    private int[] data;
-    private int top;
-
-    public Stack_Using_Array(int capacity) {
-        this.data = new int[capacity];
-        this.top = -1;
-    }
-
-    public void push(int value) {
-        if (this.top == this.data.length - 1) {
-            throw new IllegalStateException("Stack is full. Cant insert more elements.");
-        }
-        this.top++;
-        this.data[this.top] = value;
-    }
-
-    public int pop() {
-        if (isEmpty()) {
-            throw new IllegalStateException("Stack is Empty");
-        }
-        int currentSavedValue = this.data[this.top];
-        this.top--;
-        return currentSavedValue;
-    }
-
-    public int peek() {
-        if (isEmpty()) {
-            throw new IllegalStateException("Stack is empty");
-        }
-        return this.data[this.top];
-    }
-
-    public boolean isEmpty() {
-        return this.top == -1;
-    }
-}
-```
+The full `Stack_Using_Array` reference code is in [Revesion/01. String ReverseUsing_Stack.md](Revesion/01.%20String%20ReverseUsing_Stack.md).
 
 ## Revision
 
