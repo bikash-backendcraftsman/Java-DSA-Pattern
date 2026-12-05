@@ -42,43 +42,25 @@ public class CheckIfNAndItsDoubleExist {
     }
 
     /**
-     * Sort, then walk. A double that is larger sits to the right, so that pointer only
-     * moves forward. A double that is smaller (negatives) sits to the left, so a second
-     * pointer walks that side and also only moves forward. Zeros match another zero.
-     * Sorting changes the array. O(N log N) time.
+     * Sort first. One pointer j only moves forward, because 2 * arr[i] never gets
+     * smaller as i walks a sorted array. Sorting changes the array. O(N log N) time.
      */
     public boolean checkIfExistWithTwoPointers(int[] arr) {
         Arrays.sort(arr);
-        int n = arr.length;
-        int left = 0;
-        int right = 0;
-        for (int i = 0; i < n; i++) {
-            if (arr[i] == 0) {
-                if (i + 1 < n && arr[i + 1] == 0) {
-                    return true;
-                }
-                continue;
+
+        int j = 0;
+        for (int i = 0; i < arr.length; i++) {
+            int target = arr[i] * 2;
+
+            while (j < arr.length && arr[j] < target) {
+                j++;
             }
-            long target = 2L * arr[i];
-            if (target > arr[i]) {
-                if (right <= i) {
-                    right = i + 1;
-                }
-                while (right < n && arr[right] < target) {
-                    right++;
-                }
-                if (right < n && arr[right] == target) {
-                    return true;
-                }
-            } else {
-                while (left < i && arr[left] < target) {
-                    left++;
-                }
-                if (left < i && arr[left] == target) {
-                    return true;
-                }
+
+            if (j < arr.length && arr[j] == target && i != j) {
+                return true;
             }
         }
+
         return false;
     }
 

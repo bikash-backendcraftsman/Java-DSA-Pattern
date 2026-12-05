@@ -41,12 +41,11 @@ Use the table this way: highlight the words that are printed in the problem. Nam
 
 They are used only after you decide to sort. The reason is the order, not a keyword in the prompt.
 
-- Sorting makes the values monotonic. If you are looking for a **larger** double (`2 * arr[i]` when `arr[i] > 0`), that partner is somewhere to the right. Once `j` has passed a value that is too small, that index is useless for every later `i`, because later base values are even bigger. `j` only moves forward. The scan after the sort is O(N).
-- A **negative** number's double is more negative, so it sits to the **left**. One pointer that only walks right cannot see it. A second pointer walks the left side, and it also only moves forward. That is why the code has `left` and `right`, not one pointer for every sign.
-- **Zero** is its own double. Two zeros next to each other after the sort are the pair. You still require two indexes.
+- Sorting makes `arr[i]` non-decreasing, so `target = 2 * arr[i]` is also non-decreasing. That includes negatives: `-8 * 2` is `-16`, then `-4 * 2` is `-8`. The target only moves rightward, so one pointer `j` is enough, and it never moves backward. The scan after the sort is O(N).
+- `j` stops on the first value that is greater than or equal to the target. If that value equals the target and `i != j`, the pair exists. For `[-8, -4]`, `i` is on `-4`, the target is `-8`, and `j` is still on `-8` at a different index.
+- **Zero** is its own double. `[0, 0]` works because the second `0` finds the first `0` still sitting at `j`, and the indexes differ. `[0]` fails because `i == j`.
 - You pick this when the constraint is memory, or when a later problem already hands you a sorted array. You do not pick it because the sentence says "exist" or "double". Those words belong to the set.
-
-If the array can contain negatives and you only write `j` moving right looking for a larger value, `[-8, -4]` returns false. That is a wrong two-pointer solution. Say that out loud when you revise.
+- `arr[i] * 2` is an `int`. A value near `Integer.MAX_VALUE` can overflow and wrap. The HashSet method guards that. This two-pointer method does not.
 
 ## 5. Approach 1 — one-pass HashSet
 
@@ -77,7 +76,25 @@ Pass 1 stores each value and one index. Pass 2 looks up `arr[i] * 2` and rejects
 
 <span style="color:red">Pattern:</span> <span style="color:red">Two Pointers</span> after a sort you perform yourself. Time O(N log N). Extra space is the sort's own workspace.
 
-`right` hunts a larger double and never moves backward. `left` hunts a smaller double on the negative side and never moves backward. See section 4 before you memorize the loops.
+Sort, then let `j` walk forward until `arr[j]` is at least `2 * arr[i]`. Accept it only when the indexes differ.
+
+```java
+Arrays.sort(arr);
+
+int j = 0;
+for (int i = 0; i < arr.length; i++) {
+    int target = arr[i] * 2;
+
+    while (j < arr.length && arr[j] < target) {
+        j++;
+    }
+
+    if (j < arr.length && arr[j] == target && i != j) {
+        return true;
+    }
+}
+return false;
+```
 
 ## 8. How to revise this until it sticks
 
