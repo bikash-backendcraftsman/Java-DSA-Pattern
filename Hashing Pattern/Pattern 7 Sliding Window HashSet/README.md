@@ -14,7 +14,6 @@ Every row starts as **Not Completed**. GitHub does not store a click in this fil
 
 | # | Problem | Platform | Difficulty | Key Idea | Status |
 | ---: | :--- | :--- | :--- | :--- | :--- |
-
 | 1 | [Longest Substring Without Repeating](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | LeetCode 3 | Medium | Sliding window + set | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/longest-substring-without-repeating-characters/) |
 | 2 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | LeetCode 567 | Medium | Fixed window + freq | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/permutation-in-string/) |
 | 3 | [Find All Anagrams in String](https://leetcode.com/problems/find-all-anagrams-in-a-string/) | LeetCode 438 | Medium | Sliding freq | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/find-all-anagrams-in-a-string/) |

@@ -14,7 +14,6 @@ Every row starts as **Not Completed**. GitHub does not store a click in this fil
 
 | # | Problem | Platform | Difficulty | Key Idea | Status |
 | ---: | :--- | :--- | :--- | :--- | :--- |
-
 | 1 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | LeetCode 205 | Easy | Bijective mapping | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/isomorphic-strings/) |
 | 2 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | LeetCode 290 | Easy | Pattern to word map | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/word-pattern/) |
 | 3 | [Find and Replace Pattern](https://leetcode.com/problems/find-and-replace-pattern/) | LeetCode 890 | Medium | Normalize pattern | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/find-and-replace-pattern/) |

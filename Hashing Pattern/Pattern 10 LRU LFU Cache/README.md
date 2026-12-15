@@ -14,7 +14,6 @@ Every row starts as **Not Completed**. GitHub does not store a click in this fil
 
 | # | Problem | Platform | Difficulty | Key Idea | Status |
 | ---: | :--- | :--- | :--- | :--- | :--- |
-
 | 1 | [LRU Cache](https://leetcode.com/problems/lru-cache/) | LeetCode 146 | Medium | HashMap + DLL | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/lru-cache/) |
 | 2 | [LFU Cache](https://leetcode.com/problems/lfu-cache/) | LeetCode 460 | Hard | Freq buckets + DLL | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/lfu-cache/) |
 | 3 | [Design Browser History](https://leetcode.com/problems/design-browser-history/) | LeetCode 1472 | Medium | DLL or array | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/design-browser-history/) |

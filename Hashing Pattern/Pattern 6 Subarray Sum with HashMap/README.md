@@ -14,7 +14,6 @@ Every row starts as **Not Completed**. GitHub does not store a click in this fil
 
 | # | Problem | Platform | Difficulty | Key Idea | Status |
 | ---: | :--- | :--- | :--- | :--- | :--- |
-
 | 1 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | LeetCode 560 | Medium | Prefix sum map | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/subarray-sum-equals-k/) |
 | 2 | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | LeetCode 525 | Medium | 0 as -1, then prefix sum | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/contiguous-array/) |
 | 3 | [Longest Subarray Equal 0 and 1](https://www.geeksforgeeks.org/problems/largest-subarray-of-0s-and-1s/1) | GFG | Medium | Same as above | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://www.geeksforgeeks.org/problems/largest-subarray-of-0s-and-1s/1) |

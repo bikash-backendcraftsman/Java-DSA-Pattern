@@ -14,7 +14,6 @@ Every row starts as **Not Completed**. GitHub does not store a click in this fil
 
 | # | Problem | Platform | Difficulty | Key Idea | Status |
 | ---: | :--- | :--- | :--- | :--- | :--- |
-
 | 1 | [Implement Trie](https://leetcode.com/problems/implement-trie-prefix-tree/) | LeetCode 208 | Medium | Node-based prefix tree | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/implement-trie-prefix-tree/) |
 | 2 | [Design Add and Search Words](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | LeetCode 211 | Medium | Trie + DFS | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/design-add-and-search-words-data-structure/) |
 | 3 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | LeetCode 212 | Hard | Trie + backtracking | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/word-search-ii/) |

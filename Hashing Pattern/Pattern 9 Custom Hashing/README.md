@@ -14,7 +14,6 @@ Every row starts as **Not Completed**. GitHub does not store a click in this fil
 
 | # | Problem | Platform | Difficulty | Key Idea | Status |
 | ---: | :--- | :--- | :--- | :--- | :--- |
-
 | 1 | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | LeetCode 706 | Easy | Array of buckets | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/design-hashmap/) |
 | 2 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | LeetCode 705 | Easy | Same | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/design-hashset/) |
 | 3 | [My Calendar I](https://leetcode.com/problems/my-calendar-i/) | LeetCode 729 | Medium | Interval map | [![Not Completed](https://img.shields.io/badge/Not%20Completed-d73a4a)](https://leetcode.com/problems/my-calendar-i/) |
