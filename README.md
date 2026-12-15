@@ -6,3 +6,4 @@ Practice problems grouped by pattern. Each pattern has `easy`, `medium`, and `ha
 - Two Pointer Pattern
 - Fast and Slow Pointer
 - Kadens Pattern
+- Hashing Pattern
